@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Drift</string>
+    <string name="wallpaper_description">Particles, petals, neon grids and pop-able blobs that lean when you tilt and burst when you touch.</string>
+    <string name="set_wallpaper">Set as wallpaper</string>
+    <string name="tagline">Tilt it. Tap it. Watch it change with the clock.</string>
+    <string name="style_label">Style</string>
+    <string name="preview_hint">Live preview — tap it, tilt the phone, try it before you set it.</string>
+    <string name="density_label">Density</string>
+    <string name="speed_label">Speed</string>
+    <string name="glow_label">Glow</string>
+    <string name="tilt_label">React to tilt</string>
+    <string name="battery_label">React to battery</string>
+    <string name="links_label">Constellation lines</string>
+    <string name="no_picker">No live wallpaper picker on this device</string>
+    <string name="fix_lock">Show on lock screen</string>
+    <string name="fix_lock_hint">Removes the separate lock-screen wallpaper so the live one shows there too. On Xiaomi you may also need to turn off Settings → Wallpaper → Wallpaper carousel.</string>
+    <string name="lock_cleared">Lock wallpaper cleared — lock your phone to check</string>
+    <string name="lock_failed">Couldn\'t clear it: %1$s</string>
+    <string name="saver_label">Battery saver</string>
+    <string name="saver_hint">Drops to 25fps and thins everything out. Keeps the wallpaper, spends less power.</string>
+    <string name="turn_off">Turn off live wallpaper</string>
+    <string name="turn_off_hint">Removes it completely and restores your default wallpaper — zero battery cost. The app stays installed; Set as wallpaper puts it back.</string>
+    <string name="turned_off">Live wallpaper removed — default wallpaper restored</string>
+    <string name="turn_off_failed">Couldn\'t turn it off: %1$s</string>
+</resources>
